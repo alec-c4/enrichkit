@@ -1,0 +1,12 @@
+[
+  {
+    "source": "иванов иван",
+    "result": "Иванов Иван",
+    "result_genitive": "Иванова Ивана",
+    "surname": "Иванов",
+    "name": "Иван",
+    "patronymic": null,
+    "gender": "М",
+    "qc": 0
+  }
+]

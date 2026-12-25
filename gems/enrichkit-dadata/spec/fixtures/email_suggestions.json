@@ -1,0 +1,15 @@
+{
+  "suggestions": [
+    {
+      "value": "user@example.com",
+      "unrestricted_value": "user@example.com",
+      "data": {
+        "local": "user",
+        "domain": "example.com",
+        "type": null,
+        "source": null,
+        "qc": null
+      }
+    }
+  ]
+}

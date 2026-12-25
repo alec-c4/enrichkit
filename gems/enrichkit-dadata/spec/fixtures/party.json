@@ -1,0 +1,31 @@
+{
+  "suggestions": [
+    {
+      "value": "ПАО СБЕРБАНК",
+      "unrestricted_value": "ПАО СБЕРБАНК",
+      "data": {
+        "kpp": "773601001",
+        "inn": "7707083893",
+        "ogrn": "1027700132195",
+        "okpo": "00032537",
+        "type": "LEGAL",
+        "state": {
+          "status": "ACTIVE"
+        },
+        "opf": {
+          "short": "ПАО"
+        },
+        "name": {
+          "full_with_opf": "ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО \"СБЕРБАНК РОССИИ\"",
+          "short_with_opf": "ПАО СБЕРБАНК"
+        },
+        "address": {
+          "value": "г Москва, ул Вавилова, д 19",
+          "data": {
+            "country_iso_code": "RU"
+          }
+        }
+      }
+    }
+  ]
+}

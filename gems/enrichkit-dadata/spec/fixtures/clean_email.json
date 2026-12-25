@@ -1,0 +1,10 @@
+[
+  {
+    "source": "user@example/com",
+    "email": "user@example.com",
+    "local": "user",
+    "domain": "example.com",
+    "type": "PERSONAL",
+    "qc": 4
+  }
+]

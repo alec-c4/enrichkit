@@ -1,0 +1,18 @@
+[
+  {
+    "source": "+7 916 000 00 00",
+    "type": "Мобильный",
+    "phone": "+7 916 000-00-00",
+    "country_code": "7",
+    "city_code": "916",
+    "number": "0000000",
+    "extension": null,
+    "provider": "ПАО \"Пример\"",
+    "country": "Россия",
+    "region": "Москва и Московская область",
+    "city": null,
+    "timezone": "UTC+3",
+    "qc_conflict": 0,
+    "qc": 0
+  }
+]

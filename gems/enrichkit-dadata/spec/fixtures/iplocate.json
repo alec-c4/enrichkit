@@ -1,0 +1,17 @@
+{
+  "location": {
+    "value": "г Краснодар",
+    "unrestricted_value": "350000, Краснодарский край, г Краснодар",
+    "data": {
+      "postal_code": "350000",
+      "country": "Россия",
+      "country_iso_code": "RU",
+      "region_with_type": "Краснодарский край",
+      "city_with_type": "г Краснодар",
+      "fias_id": "7dfa745e-aa19-4688-b121-b655c11e482f",
+      "kladr_id": "2300000100000",
+      "geo_lat": "45.0401604",
+      "geo_lon": "38.9759647"
+    }
+  }
+}

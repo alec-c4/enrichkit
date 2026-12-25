@@ -1,0 +1,15 @@
+{
+  "suggestions": [
+    {
+      "value": "ТОО \"ПРИМЕР\"",
+      "unrestricted_value": "ТОО \"ПРИМЕР\"",
+      "data": {
+        "bin": "000000000001",
+        "status": "ACTIVE",
+        "type": "LEGAL",
+        "name_ru": "ТОО \"ПРИМЕР\"",
+        "address_ru": "г. Алматы, ул. Примерная, 1"
+      }
+    }
+  ]
+}

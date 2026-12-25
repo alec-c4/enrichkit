@@ -1,0 +1,22 @@
+{
+  "data": {
+    "surname": "ИВАНОВ",
+    "name": "ИВАН",
+    "series": "00 00",
+    "number": "000000"
+  },
+  "metadata": {
+    "surname": {
+      "confidence": 0.99
+    },
+    "name": {
+      "confidence": 0.98
+    },
+    "series": {
+      "confidence": 0.97
+    },
+    "number": {
+      "confidence": 0.96
+    }
+  }
+}

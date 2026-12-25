@@ -1,0 +1,16 @@
+{
+  "suggestions": [
+    {
+      "value": "Иванов Иван Иванович",
+      "unrestricted_value": "Иванов Иван Иванович",
+      "data": {
+        "surname": "Иванов",
+        "name": "Иван",
+        "patronymic": "Иванович",
+        "gender": "MALE",
+        "source": null,
+        "qc": "0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "suggestions": [
+    {
+      "value": "ПАО Сбербанк",
+      "unrestricted_value": "ПАО Сбербанк",
+      "data": {
+        "opf": {
+          "type": "BANK"
+        },
+        "name": {
+          "payment": "ПАО СБЕРБАНК",
+          "short": "СБЕРБАНК РОССИИ"
+        },
+        "bic": "044525225",
+        "swift": "SABRRUMM",
+        "inn": "7707083893",
+        "kpp": "773601001",
+        "correspondent_account": "30101810400000000225",
+        "registration_number": "1481",
+        "state": {
+          "status": "ACTIVE"
+        },
+        "address": {
+          "value": "г Москва, ул Вавилова, д 19"
+        }
+      }
+    }
+  ]
+}

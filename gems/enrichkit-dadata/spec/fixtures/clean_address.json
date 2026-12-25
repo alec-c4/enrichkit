@@ -1,0 +1,38 @@
+[
+  {
+    "postal_code": "127642",
+    "country": "Россия",
+    "country_iso_code": "RU",
+    "region_with_type": "г Москва",
+    "region": "Москва",
+    "area_with_type": null,
+    "city_with_type": null,
+    "settlement_with_type": null,
+    "street_with_type": "ул Сухонская",
+    "house": "11",
+    "block": null,
+    "flat": "89",
+    "fias_id": "f26b876b-6857-4951-b060-ec6559f04a9a",
+    "kladr_id": "7700000000028360004",
+    "okato": "45280583000",
+    "oktmo": "45362000",
+    "house_cadnum": "77:02:0004008:1017",
+    "geo_lat": "55.8782557",
+    "geo_lon": "37.65372",
+    "timezone": "UTC+3",
+    "metro": [
+      {
+        "name": "Бабушкинская",
+        "line": "Калужско-Рижская",
+        "distance": 1.1
+      }
+    ],
+    "source": "мск сухонска 11/-89",
+    "result": "г Москва, ул Сухонская, д 11, кв 89",
+    "qc": 0,
+    "qc_geo": 0,
+    "qc_complete": 0,
+    "qc_house": 2,
+    "unknown_future_field": "kept"
+  }
+]

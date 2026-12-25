@@ -1,0 +1,298 @@
+{
+  "sources": [
+    "https://dadata.ru/files/openapi/suggestions.yml",
+    "https://dadata.ru/files/openapi/cleaner.yml",
+    "https://dadata.ru/files/openapi/profile.yml"
+  ],
+  "operations": [
+    {
+      "source": "https://dadata.ru/files/openapi/cleaner.yml",
+      "method": "POST",
+      "url": "https://cleaner.dadata.ru/api/v1/clean",
+      "request": {
+        "type": "object",
+        "properties": [
+          "data",
+          "structure"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/cleaner.yml",
+      "method": "POST",
+      "url": "https://cleaner.dadata.ru/api/v1/clean/{type}",
+      "request": {
+        "type": "array",
+        "items": "string"
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/profile.yml",
+      "method": "GET",
+      "url": "https://dadata.ru/api/v2/profile/balance",
+      "request": null
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/profile.yml",
+      "method": "GET",
+      "url": "https://dadata.ru/api/v2/stat/daily",
+      "request": null
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/profile.yml",
+      "method": "GET",
+      "url": "https://dadata.ru/api/v2/version",
+      "request": null
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/findAffiliated/party",
+      "request": {
+        "type": "object",
+        "properties": [
+          "count",
+          "query",
+          "scope"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/findByEmail/company",
+      "request": {
+        "type": "object",
+        "properties": [
+          "count",
+          "query"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/findById/address",
+      "request": {
+        "type": "object",
+        "properties": [
+          "count",
+          "division",
+          "from_bound",
+          "language",
+          "query",
+          "to_bound"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/findById/bank",
+      "request": {
+        "type": "object",
+        "properties": [
+          "count",
+          "kpp",
+          "query"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/findById/fias",
+      "request": {
+        "type": "object",
+        "properties": [
+          "count",
+          "from_bound",
+          "query",
+          "to_bound"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/findById/party",
+      "request": {
+        "type": "object",
+        "properties": [
+          "branch_type",
+          "count",
+          "kpp",
+          "query",
+          "status",
+          "type"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/findById/{name}",
+      "request": {
+        "type": "object",
+        "properties": [
+          "count",
+          "query"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/geolocate/address",
+      "request": {
+        "type": "object",
+        "properties": [
+          "count",
+          "division",
+          "language",
+          "lat",
+          "lon",
+          "radius_meters"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/geolocate/{name}",
+      "request": {
+        "type": "object",
+        "properties": [
+          "count",
+          "filters",
+          "lat",
+          "lon",
+          "radius_meters"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/iplocate/address",
+      "request": {
+        "type": "object",
+        "properties": [
+          "division",
+          "ip",
+          "language"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/suggest/address",
+      "request": {
+        "type": "object",
+        "properties": [
+          "count",
+          "division",
+          "from_bound",
+          "language",
+          "locations",
+          "locations_boost",
+          "locations_geo",
+          "query",
+          "restrict_value",
+          "to_bound"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/suggest/bank",
+      "request": {
+        "type": "object",
+        "properties": [
+          "count",
+          "locations",
+          "locations_boost",
+          "query",
+          "status",
+          "type"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/suggest/email",
+      "request": {
+        "type": "object",
+        "properties": [
+          "count",
+          "query"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/suggest/fias",
+      "request": {
+        "type": "object",
+        "properties": [
+          "count",
+          "from_bound",
+          "locations",
+          "locations_boost",
+          "query",
+          "restrict_value",
+          "to_bound"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/suggest/fio",
+      "request": {
+        "type": "object",
+        "properties": [
+          "count",
+          "gender",
+          "parts",
+          "query"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/suggest/party",
+      "request": {
+        "type": "object",
+        "properties": [
+          "branch_type",
+          "count",
+          "locations",
+          "locations_boost",
+          "okved",
+          "query",
+          "status",
+          "type"
+        ]
+      }
+    },
+    {
+      "source": "https://dadata.ru/files/openapi/suggestions.yml",
+      "method": "POST",
+      "url": "https://suggestions.dadata.ru/suggestions/api/4_1/rs/suggest/{name}",
+      "request": {
+        "type": "object",
+        "properties": [
+          "count",
+          "filters",
+          "query"
+        ]
+      }
+    }
+  ]
+}
