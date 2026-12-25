@@ -29,6 +29,11 @@ RSpec.describe "Gem packaging" do
         expect(spec.metadata).to include("source_code_uri", "changelog_uri", "rubygems_mfa_required" => "true")
       end
 
+      it "links to the repository's default branch, master" do
+        expect(spec.metadata["source_code_uri"]).to eq("https://github.com/alec-c4/enrichkit/tree/master/gems/#{name}")
+        expect(spec.metadata["changelog_uri"]).to eq("https://github.com/alec-c4/enrichkit/blob/master/CHANGELOG.md")
+      end
+
       it "packages its code, README and license only" do
         expect(spec.files).to include(expected[:require], "README.md", "LICENSE.txt")
         expect(spec.files).to all(match(%r{\A(lib/|README\.md\z|LICENSE\.txt\z)}))

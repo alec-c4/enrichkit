@@ -3,7 +3,7 @@
 An **unofficial** [EnrichKit](https://github.com/alec-c4/enrichkit) provider for the
 [DaData.ru](https://dadata.ru/api/) API. Not affiliated with or endorsed by DaData.
 
-Coverage is listed in [docs/dadata-api.md](https://github.com/alec-c4/enrichkit/blob/main/docs/dadata-api.md);
+Coverage is listed in [docs/dadata-api.md](https://github.com/alec-c4/enrichkit/blob/master/docs/dadata-api.md);
 anything not listed there is not implemented.
 
 ## Installation
@@ -95,7 +95,7 @@ Error messages never include keys, inputs or response bodies.
 
 ## Limits
 
-See [docs/dadata-api.md](https://github.com/alec-c4/enrichkit/blob/main/docs/dadata-api.md):
+See [docs/dadata-api.md](https://github.com/alec-c4/enrichkit/blob/master/docs/dadata-api.md):
 for example 30 requests/s for suggestions, 20 requests/s for standardization, 10 requests/min
 for document recognition, 300 characters per query (checked locally).
 

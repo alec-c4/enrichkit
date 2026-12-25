@@ -45,7 +45,7 @@ The client is built on first use; booting the application never calls a provider
 `request.enrichkit` notifications carry `provider`, `operation`, `country`, `cached` and
 `result_count` — never inputs or results.
 
-See [docs/rails.md](https://github.com/alec-c4/enrichkit/blob/main/docs/rails.md) for service
+See [docs/rails.md](https://github.com/alec-c4/enrichkit/blob/master/docs/rails.md) for service
 object and ActiveJob examples.
 
 ## License

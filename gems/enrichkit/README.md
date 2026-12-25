@@ -78,7 +78,7 @@ RSpec.describe MyProvider do
 end
 ```
 
-See [docs/providers.md](https://github.com/alec-c4/enrichkit/blob/main/docs/providers.md).
+See [docs/providers.md](https://github.com/alec-c4/enrichkit/blob/master/docs/providers.md).
 
 ## License
 
