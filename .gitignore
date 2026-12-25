@@ -1,0 +1,7 @@
+/pkg/
+/.bundle/
+/vendor/bundle/
+*.gem
+.env
+.env.*
+/coverage/
