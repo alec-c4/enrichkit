@@ -11,7 +11,7 @@ gem "enrichkit-rails", path: "gems/enrichkit-rails", require: false
 gem "irb"
 gem "rake", "~> 13.0"
 gem "rspec", "~> 3.0"
-gem "webmock", "~> 3.23"
+gem "webmock", "~> 6.0"
 
 # Development tools
 gem "appraisal"
