@@ -1,0 +1,14 @@
+[tools]
+ruby = "4.0.10"
+
+[tasks.test]
+description = "Run the specs of every package"
+run = "bundle exec rake spec"
+
+[tasks.lint]
+description = "Run RuboCop"
+run = "bundle exec rubocop"
+
+[tasks.build]
+description = "Build every gem into pkg/"
+run = "bundle exec rake build"

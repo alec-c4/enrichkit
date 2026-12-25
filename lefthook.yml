@@ -1,0 +1,14 @@
+pre-commit:
+  parallel: true
+  commands:
+    gemfile:
+      glob: "{Gemfile,gems/*/*.gemspec,gems/*/lib/enrichkit/**/version.rb,gems/enrichkit/lib/enrichkit/version.rb}"
+      run: bundle install && git add Gemfile.lock
+    appraisal:
+      glob: "{Gemfile,Appraisals,gems/*/*.gemspec}"
+      run: bundle exec appraisal install && git add gemfiles/*.lock
+    rubocop:
+      glob: "**/*.rb"
+      run: bundle exec rubocop --force-exclusion {staged_files}
+    rspec:
+      run: bundle exec rake spec

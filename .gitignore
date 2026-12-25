@@ -1,7 +1,31 @@
-/pkg/
 /.bundle/
+/.yardoc
+/_yardoc/
+/coverage/
+/doc/
+/pkg/
+/tmp/
 /vendor/bundle/
+/gems/*/pkg/
+/gems/*/tmp/
+
+# rspec failure tracking
+.rspec_status
+
+# Gem build artifacts
 *.gem
+
+# Local secrets
 .env
 .env.*
-/coverage/
+!.env.example
+
+# Example apps resolve their own bundles against the local gems
+/examples/*/Gemfile.lock
+/examples/rails/log/
+/examples/rails/tmp/
+
+# Local tooling and assistant artifacts
+.ai
+.claude/
+.beads/

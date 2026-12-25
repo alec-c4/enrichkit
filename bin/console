@@ -1,0 +1,12 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require "bundler/setup"
+require "enrichkit"
+require "enrichkit/dadata"
+
+# Build clients explicitly, e.g.:
+#   client = EnrichKit::Client.new(provider: EnrichKit::Providers::Dadata.new(api_key: ENV.fetch("DADATA_API_KEY")))
+
+require "irb"
+IRB.start(__FILE__)
