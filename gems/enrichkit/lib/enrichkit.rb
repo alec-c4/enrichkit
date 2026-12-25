@@ -1,3 +1,15 @@
 # frozen_string_literal: true
 
 require "enrichkit/version"
+require "enrichkit/errors"
+require "enrichkit/operations"
+require "enrichkit/country"
+require "enrichkit/capabilities"
+require "enrichkit/value"
+require "enrichkit/values"
+require "enrichkit/result"
+require "enrichkit/provider"
+require "enrichkit/validate"
+require "enrichkit/resources"
+require "enrichkit/cache"
+require "enrichkit/client"
