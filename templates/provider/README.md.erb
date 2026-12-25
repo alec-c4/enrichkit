@@ -1,0 +1,39 @@
+# <%= gem_name %>
+
+An [EnrichKit](https://github.com/alec-c4/enrichkit) provider for <%= class_name %>.
+
+## Installation
+
+```ruby
+gem "<%= gem_name %>"
+```
+
+## Configuration
+
+```ruby
+require "enrichkit/<%= name %>"
+
+provider = EnrichKit::Providers::<%= class_name %>.new(api_key: ENV.fetch("<%= env_prefix %>_API_KEY"))
+client = EnrichKit::Client.new(provider:)
+```
+
+Read credentials from the environment or a secret store; never commit them.
+
+## Supported operations
+
+| Operation | Countries | Notes |
+|-----------|-----------|-------|
+| _none yet_ | | |
+
+## Development
+
+See [docs/providers.md](https://github.com/alec-c4/enrichkit/blob/main/docs/providers.md).
+
+```sh
+bundle exec rspec            # from gems/<%= gem_name %>
+gem build <%= gem_name %>.gemspec
+```
+
+## License
+
+MIT. See LICENSE.txt.

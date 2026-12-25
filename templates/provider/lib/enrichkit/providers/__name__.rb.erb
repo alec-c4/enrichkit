@@ -1,0 +1,47 @@
+# frozen_string_literal: true
+
+module EnrichKit
+  module Providers
+    # EnrichKit provider for <%= class_name %>.
+    #
+    #   provider = EnrichKit::Providers::<%= class_name %>.new(api_key: ENV.fetch("<%= env_prefix %>_API_KEY"))
+    #   client = EnrichKit::Client.new(provider:)
+    class <%= class_name %>
+      include EnrichKit::Provider
+
+      ID = :<%= name %>
+
+      # Declare each supported operation with the countries the provider
+      # documents coverage for, :any (not jurisdiction-specific) or :unknown.
+      # Example: "addresses.normalize" => %w[US CA]
+      CAPABILITIES = EnrichKit::Capabilities.new({})
+
+      def initialize(api_key:)
+        raise EnrichKit::ConfigurationError, "<%= class_name %> api_key is required" if api_key.to_s.strip.empty?
+
+        @api_key = api_key.to_s.dup.freeze
+        freeze
+      end
+
+      def id = ID
+
+      def capabilities = CAPABILITIES
+
+      # Dispatch each declared operation to a private method that calls the
+      # provider API, maps the response to EnrichKit value objects and returns
+      # an EnrichKit::Result. Map HTTP and transport failures to EnrichKit
+      # errors without including credentials, inputs or response bodies.
+      def call(request)
+        ensure_supported!(request)
+
+        raise EnrichKit::UnsupportedOperationError.new("#{id} has no implementation for #{request.operation}",
+          provider: id, operation: request.operation)
+      end
+
+      def inspect
+        "#<#{self.class.name} id=#{id}>"
+      end
+      alias_method :to_s, :inspect
+    end
+  end
+end

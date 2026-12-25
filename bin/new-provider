@@ -1,0 +1,24 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Usage: bin/new-provider NAME
+# Generates a provider package skeleton in gems/enrichkit-NAME.
+
+require_relative "../tasks/provider_generator"
+
+name = ARGV.first
+if name.nil? || %w[-h --help].include?(name)
+  warn "Usage: bin/new-provider NAME   (e.g. bin/new-provider melissa)"
+  exit(name.nil? ? 1 : 0)
+end
+
+root = File.expand_path("..", __dir__)
+author = `git -C #{root} config user.name 2>/dev/null`.strip
+
+begin
+  ProviderGenerator.new(name, root:, templates: File.join(root, "templates/provider"),
+    author: author.empty? ? nil : author).run
+rescue ProviderGenerator::Error => e
+  warn e.message
+  exit 1
+end

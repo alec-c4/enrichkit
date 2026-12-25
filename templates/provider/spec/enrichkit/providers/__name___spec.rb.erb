@@ -1,0 +1,12 @@
+# frozen_string_literal: true
+
+RSpec.describe EnrichKit::Providers::<%= class_name %> do
+  it_behaves_like "an EnrichKit provider" do
+    let(:provider) { described_class.new(api_key: "test-key") }
+    let(:secrets) { ["test-key"] }
+  end
+
+  it "requires an API key" do
+    expect { described_class.new(api_key: "") }.to raise_error(EnrichKit::ConfigurationError)
+  end
+end

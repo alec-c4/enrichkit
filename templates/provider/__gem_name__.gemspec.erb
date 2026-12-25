@@ -1,0 +1,22 @@
+# frozen_string_literal: true
+
+require_relative "lib/enrichkit/<%= name %>/version"
+
+Gem::Specification.new do |spec|
+  spec.name = "<%= gem_name %>"
+  spec.version = EnrichKit::<%= class_name %>::VERSION
+  spec.authors = ["<%= author %>"]
+
+  spec.summary = "<%= class_name %> provider for EnrichKit."
+  spec.homepage = "https://github.com/alec-c4/enrichkit"
+  spec.license = "MIT"
+  spec.required_ruby_version = ">= 3.3.0"
+
+  spec.metadata["source_code_uri"] = "#{spec.homepage}/tree/main/gems/<%= gem_name %>"
+  spec.metadata["rubygems_mfa_required"] = "true"
+
+  spec.files = Dir.glob(["lib/**/*.rb", "README.md", "LICENSE.txt"], base: __dir__)
+  spec.require_paths = ["lib"]
+
+  spec.add_dependency "enrichkit", "~> <%= core_version %>"
+end

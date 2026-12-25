@@ -1,0 +1,12 @@
+# frozen_string_literal: true
+
+require "enrichkit/<%= name %>"
+require "enrichkit/testing/provider_contract"
+require "webmock/rspec"
+
+WebMock.disable_net_connect!
+
+RSpec.configure do |config|
+  config.disable_monkey_patching!
+  config.order = :random
+end
