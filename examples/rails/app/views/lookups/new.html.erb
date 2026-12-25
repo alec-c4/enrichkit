@@ -1,0 +1,34 @@
+<h1>EnrichKit + DaData</h1>
+<p>Every lookup sends a real request to DaData with the keys from <code>examples/.env</code>.</p>
+
+<% if @error %>
+  <p role="alert"><%= @error %></p>
+<% end %>
+
+<%= form_with scope: :lookup, url: lookup_path do |form| %>
+  <%= form.label :operation, "Operation" %>
+  <%= form.select :operation,
+        Lookup::OPERATIONS.map { |name, op| ["#{op.label}#{" (billed)" if op.paid}", name] },
+        selected: @form[:operation] %>
+
+  <%= form.label :query, "Input" %>
+  <%= form.text_field :query, value: @form[:query], autocomplete: "off" %>
+
+  <%= form.label :country, "Country (ISO code, optional)" %>
+  <%= form.text_field :country, value: @form[:country], maxlength: 2, size: 2, autocomplete: "off" %>
+
+  <%= form.label :limit, "Maximum results (optional)" %>
+  <%= form.number_field :limit, value: @form[:limit], min: 1 %>
+
+  <%= form.label :paid, class: "check" do %>
+    <%= form.check_box :paid, {checked: @form[:paid] == "1"}, "1", "0" %>
+    I understand billed operations cost money
+  <% end %>
+
+  <%= form.submit "Run" %>
+<% end %>
+
+<% if @result %>
+  <h2>Result</h2>
+  <pre><%= JSON.pretty_generate(@result) %></pre>
+<% end %>

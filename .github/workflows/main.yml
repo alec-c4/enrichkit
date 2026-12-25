@@ -93,10 +93,29 @@ jobs:
       - name: Build gems and install them into an empty GEM_HOME
         run: bundle exec rake verify:install
 
+  examples:
+    runs-on: ubuntu-latest
+    name: Example Rails app
+    defaults:
+      run:
+        working-directory: examples/rails
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "4.0"
+          bundler-cache: true
+          working-directory: examples/rails
+      - name: Run the example app's tests (WebMock, no network)
+        run: bin/rails test
+
   ci:
     name: CI
     if: always()
-    needs: [lint, test, rails, package]
+    needs: [lint, test, rails, package, examples]
     runs-on: ubuntu-latest
     steps:
       - name: Require the existing CI jobs to succeed
@@ -105,8 +124,10 @@ jobs:
           TEST_RESULT: ${{ needs.test.result }}
           RAILS_RESULT: ${{ needs.rails.result }}
           PACKAGE_RESULT: ${{ needs.package.result }}
+          EXAMPLES_RESULT: ${{ needs.examples.result }}
         run: |
           test "$LINT_RESULT" = success
           test "$TEST_RESULT" = success
           test "$RAILS_RESULT" = success
           test "$PACKAGE_RESULT" = success
+          test "$EXAMPLES_RESULT" = success

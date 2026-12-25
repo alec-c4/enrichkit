@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EnrichKit example</title>
+    <%= csrf_meta_tags %>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 48rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #1a1a1a; }
+      label { display: block; font-weight: 600; margin-top: 1rem; }
+      input, select, button { font: inherit; padding: 0.4rem; }
+      input[type=text], select { width: 100%; box-sizing: border-box; }
+      .check { display: flex; gap: 0.5rem; align-items: center; font-weight: 400; }
+      button { margin-top: 1rem; }
+      :focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+      [role=alert] { border-left: 4px solid #b91c1c; padding: 0.5rem 1rem; background: #fef2f2; }
+      pre { background: #f4f4f5; padding: 1rem; overflow-x: auto; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <%= yield %>
+    </main>
+  </body>
+</html>
